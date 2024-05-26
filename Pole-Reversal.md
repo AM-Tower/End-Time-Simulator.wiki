@@ -4,7 +4,7 @@ On 14 January 2061, our Magnetic Poles will reverse according to the Torah or Bi
 
 We can calculate how long the Atmosphere vents.
  
-1. Take the size of Earth, with a diameter of around 7926.2109 miles on average at the center. 
+1. Take the size of Earth, with a diameter of around 7,926.2109 miles on average at the center. 
 2. Multiple that by <sup>1</sup>/<sub>137</sub> divided by all 9 valance rings of the Sun, equals 6.42 minutes. 
 3. The Torah said 42 is a Hex, for the number 66 in decimal. [The Universe Answer to Everything](https://en.wikipedia.org/wiki/42_(number)). This gives us 6.66 minutes without Gravity and our Atmosphere venting into Space.
 
@@ -18,11 +18,11 @@ This is based on the Force of Gavity we have F = MA, where F is the Force of Gra
 
 The God Formula is (+1) + (-1) = 0. This is not an Equation, it is a Formula.
 
-| State | Trinity | Visibility | Dimension | Graph                 |
-| ----- | --------| -----------|-----------| ----------------------|
-| (+1)  | Father  | Solid      | 3D        |*      *     *     *   |
-|  0    | Mother  | Invisible  | 0         |  *   *  *  *  *  *  * |
-| (-1)  | Son     | Semisolid  | 1 or 2    |    *     *     *     *|
+| State | Trinity | Visibility | Dimension | Graph --------------------|
+| ----- | --------| -----------|-----------| --------------------------|
+| (+1)  | Father  | Solid      | 3D        | *-------*-------*-------* |
+|  0    | Mother  | Invisible  | 0         | --*---*---*---*---*---*-- |
+| (-1)  | Son     | Semisolid  | 1 or 2    | ----*-------*-------*-----|
 
 In the 0 Dimension, there is no dimension for Light to move, this makes it static, and the reason it has no Acceleration. 
 
