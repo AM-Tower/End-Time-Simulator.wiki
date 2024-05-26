@@ -16,3 +16,14 @@ The Math is simple:
 
 This is based on the Force of Gavity we have F = MA, where F is the Force of Gravity in terms of the Light without Darkness known as God, that exists inside all the Atoms that make up the Mass. The Mass has a Gravitational Constant of 6.66 x 10^−11 N x m^2 / kg^2, which Newton calculated, such that we orbit the Sun at an average speed of 66,666.666 miles per hour.
 
+The God Formula is (+1) + (-1) = 0. This is not an Equation, it is a Formula.
+
+| State | Trinity | Visibility | Dimension | Graph                 |
+| ----- | --------| -----------|-----------| ----------------------|
+| (+1)  | Father  | Solid      | 3D        |*      *     *     *   |
+|  0    | Mother  | Invisible  | 0         |  *   *  *  *  *  *  * |
+| (-1)  | Son     | Semisolid  | 1 or 2    |    *     *     *     *|
+
+In the 0 Dimension, there is no dimension for Light to move, this makes it static, and the reason it has no Acceleration. 
+
+
