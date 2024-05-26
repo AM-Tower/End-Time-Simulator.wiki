@@ -6,11 +6,13 @@ We can calculate how long the Atmosphere vents.
  
 1. Take the size of Earth, with a diameter of around 7926.2109 miles on average at the center. 
 2. Multiple that by <sup>1</sup>/<sub>137</sub> divided by all 9 valance rings of the Sun, equals 6.42 minutes. 
-3. The Torah said 42 is a Hex, so it is 66 in decimal. [The Universe Answer to Everything](https://en.wikipedia.org/wiki/42_(number)), thus, we have 6.66 minutes.
+3. The Torah said 42 is a Hex, for the number 66 in decimal. [The Universe Answer to Everything](https://en.wikipedia.org/wiki/42_(number)). This gives us 6.66 minutes without Gravity and our Atmosphere venting into Space.
 
-The Math
+The Math is simple:
+
 ```
 7926.2109 × [(<sup>1</sup>/<sub>137</sub>)/9] = 6.42 ~= 6.66 Minutes
 ```
 
-This is based on the 
+This is based on the Force of Gavity we have F = MA, where F is the Force of Gravity in terms of the Light without Darkness known as God, that exists inside all the Atoms that make up the Mass. The Mass has a Gravitational Constant of 6.66 x 10^−11 N x m^2 / kg^2, which Newton calculated, such that we orbit the Sun at an average speed of 66,666.666 miles per hour.
+
