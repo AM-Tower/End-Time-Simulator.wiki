@@ -18,11 +18,11 @@ This is based on the Force of Gavity we have F = MA, where F is the Force of Gra
 
 The God Formula is (+1) + (-1) = 0. This is not an Equation, it is a Formula.
 
-| State | Trinity | Visibility | Dimension | Graph ------------------- |
-| ----- | --------| -----------|-----------| ------------------------- |
-| (+1)  | Father  | Solid      | 3D        | *_______*_______*_______* |
-|  0    | Mother  | Invisible  | 0         | __*___*___*___*___*___*__ |
-| (-1)  | Son     | Semisolid  | 1 or 2    | ____*_______*_______*____ |
+| State | Trinity | Visibility | Dimension | Graph -------------------- |
+| ----- | --------| -----------|-----------| -------------------------- |
+| (+1)  | Father  | Solid      | 3D        | +1______+1______+1______+1 |
+|  0    | Mother  | Invisible  | 0         | ___0___0___0___0___0___0__ |
+| (-1)  | Son     | Semisolid  | 1 or 2    | ____-1______-1______-1____ |
 
 In the 0 Dimension, there is no dimension for Light to move, this makes it static, and the reason it has no Acceleration. 
 
