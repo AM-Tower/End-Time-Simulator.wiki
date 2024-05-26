@@ -1,5 +1,7 @@
 # Rebirth of our Magnetosphere
 
+On 14 January 2061, our Magnetic Poles will reverse according to the Torah or Bible, calculated by Sir Issac Newton.
+
 We can calculate how long the Atmosphere vents.
  
 1. Take the size of Earth, which has a diameter of around 7926.2109 miles on average at the center. 
@@ -8,5 +10,5 @@ We can calculate how long the Atmosphere vents.
 
 The Math
 ```
-7926.2109 × [(1/137)/9] = 6.42 ~= 6.66 Minutes
+7926.2109 × [(<sup>1</sup>/<sub>137</sub>)/9] = 6.42 ~= 6.66 Minutes
 ```
