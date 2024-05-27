@@ -33,4 +33,6 @@ The God Formula is (+1) + (-1) = 0. This is not an Equation, it is a Formula.
 
 In the 0 Dimension, there is no dimension for Light to move, this makes it static, and the reason it has no Acceleration. 
 
+Note the Torah in the third century said the Holy Ghost Spirit of Mother Nature, proving God is a Female, the only way God could create Life. This is not by Birth, but Atomically. God makes the Atom by dressing it in Neutrinos to give it Mass. 
+
 
