@@ -1,6 +1,6 @@
 # Pole Reversal and our Magnetosphere
 
-On 14 January 2061, our Magnetic Poles will reverse according to the Torah or Bible, calculated by Sir Issac Newton.
+The End of Time is on 14 January 2061, calculated by Sir Issac Newton, according to the Torah or Bible based on it. Our Magnetic Poles will reverse. Between the shift in polarity, the energy goes from positive or south to negative or north, as it passes through the ground, or 0 waveform, the Magnetic strength will decay to 0, which will cause our Magnetosphere to collapse.
 
 We can calculate how long the Atmosphere vents.
  
@@ -14,7 +14,7 @@ The Math is simple:
 7,926.2109 × [(<sup>1</sup>/<sub>137</sub>)/9] = 6.42 ~= 6.66 Minutes
 ```
 
-This is based on the Force of Gavity we have F = MA, where F is the Force of Gravity in terms of the Light without Darkness known as God, that exists inside all the Atoms that make up the Mass. The Mass has a Gravitational Constant of 6.66 x 10^−11 N x m^2 / kg^2, which Newton calculated, such that we orbit the Sun at an average speed of 66,666.666 miles per hour.
+This is based on the Force of Gavity we have F = MA, where F is the Force of Gravity in terms of the Light without Darkness known as God, that exists inside all the Atoms that make up the Mass. The Mass has a Gravitational Constant of 6.66 x 10<sup>−11</sup> N x m<sup>2</sup> / kg<sup>2</sup>, which Newton calculated, such that we orbit the Sun at an average speed of 66,666.666 miles per hour.
 
 The God Formula is (+1) + (-1) = 0. This is not an Equation, it is a Formula.
 
